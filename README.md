@@ -147,12 +147,3 @@ If you have questions, feel free to reach out:
 
 * Email: [your.email@example.com](abdallahmohamedalhesh@gmail.com)
 * GitHub: [your-username](https://github.com/AbdallahElesh22/)
-
----
-
-```
-
----
-
-هل ترغب أن أرسل لك أيضًا ملف `requirements.txt` جاهزًا أو سكريبتات `train_classifier.py` و `train_unet.py`؟
-```
